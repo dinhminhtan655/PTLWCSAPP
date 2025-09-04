@@ -1,0 +1,16 @@
+package com.wcs.ptlapp.api;
+
+/**
+ * Created by buu on 13/05/2016.
+ */
+public class EquipmentInventoryParameter {
+    private String UserName;
+    private String ScanResult;
+    private String DeviceNumber;
+
+    public EquipmentInventoryParameter(String userName, String scanResult, String deviceNumber) {
+        UserName = userName;
+        ScanResult = scanResult;
+        DeviceNumber = deviceNumber;
+    }
+}

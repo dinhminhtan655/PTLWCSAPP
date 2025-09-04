@@ -1,0 +1,299 @@
+14:40:12.390 [DEBUG] [org.gradle.launcher.daemon.bootstrap.DaemonMain] Assuming the daemon was started with following jvm opts: [-Xmx1536m, -Dfile.encoding=windows-1252, -Duser.country=US, -Duser.language=en, -Duser.variant]
+14:40:12.528 [DEBUG] [org.gradle.internal.nativeintegration.services.NativeServices] Native-platform posix files integration is not available. Continuing with fallback.
+14:40:12.595 [INFO] [org.gradle.launcher.daemon.server.Daemon] start() called on daemon - DefaultDaemonContext[uid=30d8d464-a37a-4cb1-ae1f-1c8230bf7459,javaHome=C:\Users\Admin\.jdks\corretto-1.8.0_312,daemonRegistryDir=D:\Develop\Android app\wcs-2021\wcs\daemon,pid=20392,idleTimeout=10800000,priority=NORMAL,daemonOpts=-Xmx1536m,-Dfile.encoding=windows-1252,-Duser.country=US,-Duser.language=en,-Duser.variant]
+14:40:12.946 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Software Loopback Interface 1
+14:40:12.947 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? true
+14:40:12.948 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding loopback address /127.0.0.1
+14:40:12.948 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding loopback address /0:0:0:0:0:0:0:1
+14:40:12.954 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft 6to4 Adapter
+14:40:12.956 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:12.956 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Kernel Debug Network Adapter
+14:40:12.958 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:12.958 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Realtek PCIe FE Family Controller
+14:40:12.960 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:12.960 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Bluetooth Device (Personal Area Network)
+14:40:12.962 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:12.962 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:3596:c023:6444:3501%eth2
+14:40:12.963 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft IP-HTTPS Platform Adapter
+14:40:12.964 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:12.964 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (L2TP)
+14:40:12.966 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:12.966 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (IKEv2)
+14:40:12.968 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:12.968 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (IP)
+14:40:12.970 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:12.970 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Infineon AN983B PCI Based Fast Ethernet Adapter
+14:40:12.972 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:12.972 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter
+14:40:12.974 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:12.974 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:6143:2317:46f:4e02%wlan0
+14:40:12.975 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter #4
+14:40:12.976 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:12.977 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:4494:f9e6:724b:d960%wlan1
+14:40:12.977 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Realtek 8822BE Wireless LAN 802.11ac PCI-E NIC
+14:40:12.978 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:12.979 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /192.168.9.69
+14:40:12.979 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:ec1a:7b8a:2783:e0cf%wlan2
+14:40:12.979 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface RAS Async Adapter
+14:40:12.981 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:12.981 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Teredo Tunneling Adapter
+14:40:12.982 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:12.982 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (Network Monitor)
+14:40:12.984 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:12.984 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Realtek PCIe GBE Family Controller
+14:40:12.986 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:12.986 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:508c:ec59:3649:911b%eth6
+14:40:12.986 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (PPTP)
+14:40:12.988 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:12.988 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (IPv6)
+14:40:12.990 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:12.990 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (SSTP)
+14:40:12.993 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:12.993 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (PPPOE)
+14:40:12.995 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:12.995 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Realtek PCIe GBE Family Controller-WFP Native MAC Layer LightWeight Filter-0000
+14:40:12.997 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:12.997 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Realtek PCIe GBE Family Controller-QoS Packet Scheduler-0000
+14:40:12.998 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:12.998 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Realtek PCIe GBE Family Controller-WFP 802.3 MAC Layer LightWeight Filter-0000
+14:40:13.000 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:13.000 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Realtek 8822BE Wireless LAN 802.11ac PCI-E NIC-WFP Native MAC Layer LightWeight Filter-0000
+14:40:13.002 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:13.002 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Realtek 8822BE Wireless LAN 802.11ac PCI-E NIC-Virtual WiFi Filter Driver-0000
+14:40:13.004 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:13.004 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Realtek 8822BE Wireless LAN 802.11ac PCI-E NIC-Native WiFi Filter Driver-0000
+14:40:13.006 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:13.006 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Realtek 8822BE Wireless LAN 802.11ac PCI-E NIC-QoS Packet Scheduler-0000
+14:40:13.008 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:13.008 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Realtek 8822BE Wireless LAN 802.11ac PCI-E NIC-WFP 802.3 MAC Layer LightWeight Filter-0000
+14:40:13.009 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:13.009 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter-WFP Native MAC Layer LightWeight Filter-0000
+14:40:13.011 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:13.011 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter-Native WiFi Filter Driver-0000
+14:40:13.013 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:13.013 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter-QoS Packet Scheduler-0000
+14:40:13.014 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:13.015 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter-WFP 802.3 MAC Layer LightWeight Filter-0000
+14:40:13.016 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:13.016 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (IP)-WFP Native MAC Layer LightWeight Filter-0000
+14:40:13.018 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:13.018 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (IP)-QoS Packet Scheduler-0000
+14:40:13.020 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:13.020 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (IPv6)-WFP Native MAC Layer LightWeight Filter-0000
+14:40:13.021 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:13.021 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (IPv6)-QoS Packet Scheduler-0000
+14:40:13.023 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:13.023 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (Network Monitor)-WFP Native MAC Layer LightWeight Filter-0000
+14:40:13.025 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:13.025 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (Network Monitor)-QoS Packet Scheduler-0000
+14:40:13.026 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:13.026 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter #4-WFP Native MAC Layer LightWeight Filter-0000
+14:40:13.028 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:13.028 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter #4-Native WiFi Filter Driver-0000
+14:40:13.030 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:13.030 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter #4-QoS Packet Scheduler-0000
+14:40:13.031 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:13.031 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter #4-WFP 802.3 MAC Layer LightWeight Filter-0000
+14:40:13.033 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+14:40:13.036 [DEBUG] [org.gradle.internal.remote.internal.inet.TcpIncomingConnector] Listening on [cc65806b-c83c-4226-958d-3407d76f8b23 port:32359, addresses:[/127.0.0.1, /0:0:0:0:0:0:0:1]].
+14:40:13.041 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] Daemon starting at: Fri Apr 15 14:40:13 ICT 2022, with address: [cc65806b-c83c-4226-958d-3407d76f8b23 port:32359, addresses:[/127.0.0.1, /0:0:0:0:0:0:0:1]]
+14:40:13.042 [INFO] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Advertising the daemon address to the clients: [cc65806b-c83c-4226-958d-3407d76f8b23 port:32359, addresses:[/127.0.0.1, /0:0:0:0:0:0:0:1]]
+14:40:13.042 [DEBUG] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Advertised daemon context: DefaultDaemonContext[uid=30d8d464-a37a-4cb1-ae1f-1c8230bf7459,javaHome=C:\Users\Admin\.jdks\corretto-1.8.0_312,daemonRegistryDir=D:\Develop\Android app\wcs-2021\wcs\daemon,pid=20392,idleTimeout=10800000,priority=NORMAL,daemonOpts=-Xmx1536m,-Dfile.encoding=windows-1252,-Duser.country=US,-Duser.language=en,-Duser.variant]
+14:40:13.042 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Storing daemon address: [cc65806b-c83c-4226-958d-3407d76f8b23 port:32359, addresses:[/127.0.0.1, /0:0:0:0:0:0:0:1]], context: DefaultDaemonContext[uid=30d8d464-a37a-4cb1-ae1f-1c8230bf7459,javaHome=C:\Users\Admin\.jdks\corretto-1.8.0_312,daemonRegistryDir=D:\Develop\Android app\wcs-2021\wcs\daemon,pid=20392,idleTimeout=10800000,priority=NORMAL,daemonOpts=-Xmx1536m,-Dfile.encoding=windows-1252,-Duser.country=US,-Duser.language=en,-Duser.variant]
+14:40:13.056 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+14:40:13.058 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+14:40:13.062 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+14:40:13.062 [LIFECYCLE] [org.gradle.launcher.daemon.server.Daemon] Daemon server started.
+14:40:13.063 [DEBUG] [org.gradle.launcher.daemon.bootstrap.DaemonStartupCommunication] Completed writing the daemon greeting. Closing streams...
+14:40:13.067 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] stopOnExpiration() called on daemon
+14:40:13.068 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] awaitExpiration() called on daemon
+14:40:13.068 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+14:40:13.071 [DEBUG] [org.gradle.internal.remote.internal.inet.TcpIncomingConnector] Accepted connection from /127.0.0.1:32361 to /127.0.0.1:32359.
+14:40:13.154 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 18: received class org.gradle.launcher.daemon.protocol.Build
+14:40:13.155 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 18: Received non-IO message from client: Build{id=04d92b6b-0ee0-4991-96fb-daef08887b77, currentDir=D:\Develop\Android app\wcs-2022\wcs}
+14:40:13.155 [INFO] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Received command: Build{id=04d92b6b-0ee0-4991-96fb-daef08887b77, currentDir=D:\Develop\Android app\wcs-2022\wcs}.
+14:40:13.155 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Starting executing command: Build{id=04d92b6b-0ee0-4991-96fb-daef08887b77, currentDir=D:\Develop\Android app\wcs-2022\wcs} with connection: socket connection from /127.0.0.1:32359 to /127.0.0.1:32361.
+14:40:13.156 [ERROR] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: started DaemonCommandExecution[command = Build{id=04d92b6b-0ee0-4991-96fb-daef08887b77, currentDir=D:\Develop\Android app\wcs-2022\wcs}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:32359 to /127.0.0.1:32361] after 0.0 minutes of idle
+14:40:13.157 [INFO] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Marking the daemon as busy, address: [cc65806b-c83c-4226-958d-3407d76f8b23 port:32359, addresses:[/127.0.0.1, /0:0:0:0:0:0:0:1]]
+14:40:13.157 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Marking busy by address: [cc65806b-c83c-4226-958d-3407d76f8b23 port:32359, addresses:[/127.0.0.1, /0:0:0:0:0:0:0:1]]
+14:40:13.160 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+14:40:13.160 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+14:40:13.166 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+14:40:13.167 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] resetting idle timer
+14:40:13.167 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+14:40:13.167 [INFO] [org.gradle.launcher.daemon.server.exec.StartBuildOrRespondWithBusy] Daemon is about to start building Build{id=04d92b6b-0ee0-4991-96fb-daef08887b77, currentDir=D:\Develop\Android app\wcs-2022\wcs}. Dispatching build started information...
+14:40:13.168 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 20: dispatching class org.gradle.launcher.daemon.protocol.BuildStarted
+14:40:13.170 [DEBUG] [org.gradle.launcher.daemon.server.exec.EstablishBuildEnvironment] Configuring env variables: {USERDOMAIN_ROAMINGPROFILE=DESKTOP-NE70A7B, LOCALAPPDATA=C:\Users\Admin\AppData\Local, PROCESSOR_LEVEL=6, VS140COMNTOOLS=C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\Tools\, USERDOMAIN=DESKTOP-NE70A7B, LOGONSERVER=\\DESKTOP-NE70A7B, FPS_BROWSER_APP_PROFILE_STRING=Internet Explorer, SESSIONNAME=Console, ALLUSERSPROFILE=C:\ProgramData, PROCESSOR_ARCHITECTURE=AMD64, PSModulePath=C:\Program Files\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules, SystemDrive=C:, OneDrive=C:\Users\Admin\OneDrive, APPDATA=C:\Users\Admin\AppData\Roaming, USERNAME=Admin, ProgramFiles(x86)=C:\Program Files (x86), CommonProgramFiles=C:\Program Files\Common Files, Path=C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\WINDOWS\system32\config\systemprofile\.dnx\bin;C:\Program Files\Microsoft DNX\Dnvm\;C:\Program Files\Microsoft SQL Server\120\Tools\Binn\;C:\Program Files (x86)\Microsoft SQL Server\150\DTS\Binn\;C:\Program Files\Azure Data Studio\bin;C:\Program Files\TortoiseSVN\bin;C:\Program Files (x86)\QuickTime\QTSystem\;C:\Program Files\Git\cmd;C:\Users\Admin\AppData\Local\Microsoft\WindowsApps;;C:\Program Files\Azure Data Studio\bin, FPS_BROWSER_USER_PROFILE_STRING=Default, PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC, DriverData=C:\Windows\System32\Drivers\DriverData, OS=Windows_NT, COMPUTERNAME=DESKTOP-NE70A7B, PROCESSOR_REVISION=9e0a, CommonProgramW6432=C:\Program Files\Common Files, ComSpec=C:\WINDOWS\system32\cmd.exe, ProgramData=C:\ProgramData, ProgramW6432=C:\Program Files, SystemRoot=C:\WINDOWS, HOMEPATH=\Users\Admin, TEMP=C:\Users\Admin\AppData\Local\Temp, PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 158 Stepping 10, GenuineIntel, HOMEDRIVE=C:, USERPROFILE=C:\Users\Admin, TMP=C:\Users\Admin\AppData\Local\Temp, CommonProgramFiles(x86)=C:\Program Files (x86)\Common Files, ProgramFiles=C:\Program Files, PUBLIC=C:\Users\Public, windir=C:\WINDOWS, NUMBER_OF_PROCESSORS=12, =::=::\, IDEA_INITIAL_DIRECTORY=C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Android Studio}
+14:40:13.171 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 18: received class org.gradle.launcher.daemon.protocol.CloseInput
+14:40:13.171 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 18: Received IO message from client: org.gradle.launcher.daemon.protocol.CloseInput@372450db
+14:40:13.177 [DEBUG] [org.gradle.launcher.daemon.server.exec.LogToClient] About to start relaying all logs to the client via the connection.
+14:40:13.177 [INFO] [org.gradle.launcher.daemon.server.exec.LogToClient] The client will now receive all logging from the daemon (pid: 20392). The daemon log file: D:\Develop\Android app\wcs-2021\wcs\daemon\5.4.1\daemon-20392.out.log
+14:40:13.179 [INFO] [org.gradle.launcher.daemon.server.exec.LogAndCheckHealth] Starting build in new daemon [memory: 1.4 GB]
+14:40:13.180 [INFO] [org.gradle.launcher.daemon.server.exec.ForwardClientInput] Closing daemon's stdin at end of input.
+14:40:13.181 [INFO] [org.gradle.launcher.daemon.server.exec.ForwardClientInput] The daemon will no longer process any standard input.
+14:40:13.207 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] The daemon has started executing the build.
+14:40:13.208 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] Executing build with daemon context: DefaultDaemonContext[uid=30d8d464-a37a-4cb1-ae1f-1c8230bf7459,javaHome=C:\Users\Admin\.jdks\corretto-1.8.0_312,daemonRegistryDir=D:\Develop\Android app\wcs-2021\wcs\daemon,pid=20392,idleTimeout=10800000,priority=NORMAL,daemonOpts=-Xmx1536m,-Dfile.encoding=windows-1252,-Duser.country=US,-Duser.language=en,-Duser.variant]
+registerResGeneratingTask is deprecated, use registerGeneratedResFolders(FileCollection)
+registerResGeneratingTask is deprecated, use registerGeneratedResFolders(FileCollection)
+registerResGeneratingTask is deprecated, use registerGeneratedResFolders(FileCollection)
+Warning: Mapping new ns http://schemas.android.com/repository/android/common/02 to old ns http://schemas.android.com/repository/android/common/01
+Warning: Mapping new ns http://schemas.android.com/repository/android/generic/02 to old ns http://schemas.android.com/repository/android/generic/01
+Warning: Mapping new ns http://schemas.android.com/sdk/android/repo/addon2/02 to old ns http://schemas.android.com/sdk/android/repo/addon2/01
+Warning: Mapping new ns http://schemas.android.com/sdk/android/repo/repository2/02 to old ns http://schemas.android.com/sdk/android/repo/repository2/01
+Warning: Mapping new ns http://schemas.android.com/sdk/android/repo/sys-img2/02 to old ns http://schemas.android.com/sdk/android/repo/sys-img2/01
+
+BUILD SUCCESSFUL in 53s
+14:40:53.108 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Lock on artifact cache (D:\Develop\Android app\wcs-2021\wcs\caches\modules-2) requested by another process - releasing lock.
+14:40:53.108 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for artifact cache (D:\Develop\Android app\wcs-2021\wcs\caches\modules-2)
+14:40:53.109 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache module-artifacts.bin (D:\Develop\Android app\wcs-2021\wcs\caches\modules-2\metadata-2.71\module-artifacts.bin)
+14:40:53.109 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache module-artifact.bin (D:\Develop\Android app\wcs-2021\wcs\caches\modules-2\metadata-2.71\module-artifact.bin)
+14:40:53.109 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache module-metadata.bin (D:\Develop\Android app\wcs-2021\wcs\caches\modules-2\metadata-2.71\module-metadata.bin)
+14:40:53.109 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on artifact cache (D:\Develop\Android app\wcs-2021\wcs\caches\modules-2).
+14:40:53.110 [DEBUG] [org.gradle.cache.internal.locklistener.FileLockCommunicator] Confirming lock release to Gradle process at port 60737 for lock with id -1938908701425007240.
+14:40:53.110 [DEBUG] [org.gradle.cache.internal.locklistener.FileLockCommunicator] Confirming lock release to Gradle process at port 60737 for lock with id -1938908701425007240.
+14:40:53.121 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] The daemon has finished executing the build.
+14:40:53.145 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+14:40:53.145 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: finished waiting for DaemonCommandExecution[command = Build{id=04d92b6b-0ee0-4991-96fb-daef08887b77, currentDir=D:\Develop\Android app\wcs-2022\wcs}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:32359 to /127.0.0.1:32361]. Result org.gradle.launcher.daemon.server.DaemonStateCoordinator@264860df with state Busy
+14:40:53.145 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: completed DaemonCommandExecution[command = Build{id=04d92b6b-0ee0-4991-96fb-daef08887b77, currentDir=D:\Develop\Android app\wcs-2022\wcs}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:32359 to /127.0.0.1:32361]
+14:40:53.145 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] resetting idle timer
+14:40:53.145 [INFO] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Marking the daemon as idle, address: [cc65806b-c83c-4226-958d-3407d76f8b23 port:32359, addresses:[/127.0.0.1, /0:0:0:0:0:0:0:1]]
+14:40:53.145 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Marking busy by address: [cc65806b-c83c-4226-958d-3407d76f8b23 port:32359, addresses:[/127.0.0.1, /0:0:0:0:0:0:0:1]]
+14:40:53.146 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+14:40:53.146 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+14:40:53.147 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+14:40:53.148 [DEBUG] [org.gradle.launcher.daemon.server.exec.ReturnResult] Daemon is dispatching the build result: Success[value=org.gradle.launcher.exec.BuildActionResult@3731c4b3]
+14:40:53.148 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 17: dispatching class org.gradle.launcher.daemon.protocol.Success
+14:40:53.148 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+14:40:53.148 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Finishing executing command: Build{id=04d92b6b-0ee0-4991-96fb-daef08887b77, currentDir=D:\Develop\Android app\wcs-2022\wcs}
+14:40:53.149 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 18: received class org.gradle.launcher.daemon.protocol.Finished
+14:40:53.150 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 18: Received non-IO message from client: org.gradle.launcher.daemon.protocol.Finished@231763c7
+14:40:53.150 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Received finished message: org.gradle.launcher.daemon.protocol.Finished@231763c7
+14:40:53.150 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 17: stopping connection
+14:40:53.151 [DEBUG] [org.gradle.internal.remote.internal.inet.SocketConnection] Discarding EOFException: java.io.EOFException
+14:40:53.151 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 18: received null
+14:40:53.152 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 18: Received end-of-input from client.
+14:40:53.152 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 17: stopping connection
+14:40:54.744 [DEBUG] [org.gradle.process.internal.health.memory.MemoryManager] Emitting OS memory status event {Total: 17045016576, Free: 4770791424}
+14:40:54.744 [DEBUG] [org.gradle.launcher.daemon.server.health.LowMemoryDaemonExpirationStrategy] Received memory status update: {Total: 17045016576, Free: 4770791424}
+14:40:54.744 [DEBUG] [org.gradle.process.internal.health.memory.MemoryManager] Emitting JVM memory status event {Maximum: 1431830528, Committed: 360710144}
+14:40:59.749 [DEBUG] [org.gradle.process.internal.health.memory.MemoryManager] Emitting OS memory status event {Total: 17045016576, Free: 4601159680}
+14:40:59.749 [DEBUG] [org.gradle.launcher.daemon.server.health.LowMemoryDaemonExpirationStrategy] Received memory status update: {Total: 17045016576, Free: 4601159680}
+14:40:59.749 [DEBUG] [org.gradle.process.internal.health.memory.MemoryManager] Emitting JVM memory status event {Maximum: 1431830528, Committed: 360710144}
+14:41:03.069 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] DaemonExpirationPeriodicCheck running
+14:41:03.074 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+14:41:03.075 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+14:41:03.081 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+14:41:03.082 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+14:41:03.083 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+14:41:03.083 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+14:41:04.745 [DEBUG] [org.gradle.process.internal.health.memory.MemoryManager] Emitting OS memory status event {Total: 17045016576, Free: 4329504768}
+14:41:04.745 [DEBUG] [org.gradle.launcher.daemon.server.health.LowMemoryDaemonExpirationStrategy] Received memory status update: {Total: 17045016576, Free: 4329504768}
+14:41:04.745 [DEBUG] [org.gradle.process.internal.health.memory.MemoryManager] Emitting JVM memory status event {Maximum: 1431830528, Committed: 360710144}
+14:41:09.744 [DEBUG] [org.gradle.process.internal.health.memory.MemoryManager] Emitting OS memory status event {Total: 17045016576, Free: 4118294528}
+14:41:09.744 [DEBUG] [org.gradle.launcher.daemon.server.health.LowMemoryDaemonExpirationStrategy] Received memory status update: {Total: 17045016576, Free: 4118294528}
+14:41:09.744 [DEBUG] [org.gradle.process.internal.health.memory.MemoryManager] Emitting JVM memory status event {Maximum: 1431830528, Committed: 360710144}
+14:41:13.077 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] DaemonExpirationPeriodicCheck running
+14:41:13.078 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+14:41:13.078 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+14:41:13.078 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+14:41:13.079 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+14:41:13.079 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+14:41:13.079 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+14:41:13.080 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+14:41:13.080 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+14:41:13.080 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+14:41:13.081 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+14:41:13.081 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+14:41:13.081 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+14:41:13.081 [DEBUG] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Storing daemon stop event: other compatible daemons were started and after being idle for 0 minutes and not recently used
+14:41:13.082 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Storing daemon stop event with timestamp 1650008473082
+14:41:13.083 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+14:41:13.083 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+14:41:13.084 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+14:41:13.085 [LIFECYCLE] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Daemon will be stopped at the end of the build other compatible daemons were started and after being idle for 0 minutes and not recently used
+14:41:13.085 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Marking daemon stopped due to other compatible daemons were started and after being idle for 0 minutes and not recently used. The daemon is running a build: false
+14:41:13.085 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon has stopped.
+14:41:13.085 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] stop() called on daemon
+14:41:13.085 [INFO] [org.gradle.launcher.daemon.server.Daemon] Stop requested. Daemon is removing its presence from the registry...
+14:41:13.085 [DEBUG] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Removing our presence to clients, eg. removing this address from the registry: [cc65806b-c83c-4226-958d-3407d76f8b23 port:32359, addresses:[/127.0.0.1, /0:0:0:0:0:0:0:1]]
+14:41:13.085 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Removing daemon address: [cc65806b-c83c-4226-958d-3407d76f8b23 port:32359, addresses:[/127.0.0.1, /0:0:0:0:0:0:0:1]]
+14:41:13.092 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+14:41:13.092 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+14:41:13.099 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+14:41:13.099 [DEBUG] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Address removed from registry.
+14:41:13.101 [DEBUG] [org.gradle.cache.internal.DefaultPersistentDirectoryStore] jars (D:\Develop\Android app\wcs-2021\wcs\caches\jars-3) has last been fully cleaned up 118 hours ago
+14:41:13.104 [DEBUG] [org.gradle.cache.internal.AbstractCacheCleanup] jars (D:\Develop\Android app\wcs-2021\wcs\caches\jars-3) cleanup deleted 0 files/directories.
+14:41:13.104 [INFO] [org.gradle.cache.internal.LeastRecentlyUsedCacheCleanup] jars (D:\Develop\Android app\wcs-2021\wcs\caches\jars-3) removing files not accessed on or after Fri Apr 08 14:40:14 ICT 2022.
+14:41:13.104 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Acquiring file lock for journal cache (D:\Develop\Android app\wcs-2021\wcs\caches\journal-1)
+14:41:13.108 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on journal cache (D:\Develop\Android app\wcs-2021\wcs\caches\journal-1).
+14:41:13.108 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] The file lock is held by a different Gradle process (pid: 16992, lockId: -5743385860936136933). Pinged owner at port 60737
+14:41:13.108 [DEBUG] [org.gradle.cache.internal.locklistener.DefaultFileLockContentionHandler] Gradle process at port 60737 confirmed unlock request for lock with id -5743385860936136933.
+14:41:13.108 [DEBUG] [org.gradle.cache.internal.locklistener.DefaultFileLockContentionHandler] Gradle process at port 60737 confirmed unlock request for lock with id -5743385860936136933.
+14:41:13.109 [DEBUG] [org.gradle.cache.internal.locklistener.DefaultFileLockContentionHandler] Gradle process at port 60737 confirmed lock release for lock with id -5743385860936136933.
+14:41:13.110 [DEBUG] [org.gradle.cache.internal.locklistener.DefaultFileLockContentionHandler] Triggering lock release signal for lock with id -5743385860936136933.
+14:41:13.110 [DEBUG] [org.gradle.cache.internal.locklistener.DefaultFileLockContentionHandler] Gradle process at port 60737 confirmed lock release for lock with id -5743385860936136933.
+14:41:13.110 [DEBUG] [org.gradle.cache.internal.locklistener.DefaultFileLockContentionHandler] Triggering lock release signal for lock with id -5743385860936136933.
+14:41:13.110 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on journal cache (D:\Develop\Android app\wcs-2021\wcs\caches\journal-1).
+14:41:13.110 [INFO] [org.gradle.cache.internal.InMemoryDecoratedCache] Invalidating in-memory cache of D:\Develop\Android app\wcs-2021\wcs\caches\journal-1\file-access.bin
+14:41:13.111 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Opening cache file-access.bin (D:\Develop\Android app\wcs-2021\wcs\caches\journal-1\file-access.bin)
+14:41:13.117 [DEBUG] [org.gradle.cache.internal.AbstractCacheCleanup] jars (D:\Develop\Android app\wcs-2021\wcs\caches\jars-3) cleanup deleted 0 files/directories.
+14:41:13.117 [INFO] [org.gradle.cache.internal.DefaultPersistentDirectoryStore] jars (D:\Develop\Android app\wcs-2021\wcs\caches\jars-3) cleaned up in 0.016 secs.
+14:41:13.118 [DEBUG] [org.gradle.cache.internal.DefaultCacheAccess] Cache jars (D:\Develop\Android app\wcs-2021\wcs\caches\jars-3) was closed 7 times.
+14:41:13.125 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for file hash cache (D:\Develop\Android app\wcs-2021\wcs\caches\5.4.1\fileHashes)
+14:41:13.126 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache fileHashes.bin (D:\Develop\Android app\wcs-2021\wcs\caches\5.4.1\fileHashes\fileHashes.bin)
+14:41:13.126 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on file hash cache (D:\Develop\Android app\wcs-2021\wcs\caches\5.4.1\fileHashes).
+14:41:13.126 [DEBUG] [org.gradle.cache.internal.DefaultCacheAccess] Cache file hash cache (D:\Develop\Android app\wcs-2021\wcs\caches\5.4.1\fileHashes) was closed 12 times.
+14:41:13.127 [DEBUG] [org.gradle.cache.internal.DefaultCacheAccess] Cache Generated Gradle JARs cache (D:\Develop\Android app\wcs-2021\wcs\caches\5.4.1\generated-gradle-jars) was closed 0 times.
+14:41:13.127 [DEBUG] [org.gradle.cache.internal.DefaultPersistentDirectoryStore] artifact cache (D:\Develop\Android app\wcs-2021\wcs\caches\modules-2) has last been fully cleaned up 118 hours ago
+14:41:13.128 [DEBUG] [org.gradle.cache.internal.AbstractCacheCleanup] artifact cache (D:\Develop\Android app\wcs-2021\wcs\caches\modules-2) cleanup deleted 0 files/directories.
+14:41:13.129 [DEBUG] [org.gradle.cache.internal.AbstractCacheCleanup] artifact cache (D:\Develop\Android app\wcs-2021\wcs\caches\modules-2) [subdir: D:\Develop\Android app\wcs-2021\wcs\caches\modules-2\resources-2.1] cleanup deleted 0 files/directories.
+14:41:13.129 [INFO] [org.gradle.cache.internal.LeastRecentlyUsedCacheCleanup] artifact cache (D:\Develop\Android app\wcs-2021\wcs\caches\modules-2) [subdir: D:\Develop\Android app\wcs-2021\wcs\caches\modules-2\resources-2.1] removing files not accessed on or after Wed Mar 16 14:40:15 ICT 2022.
+14:41:13.130 [DEBUG] [org.gradle.cache.internal.AbstractCacheCleanup] artifact cache (D:\Develop\Android app\wcs-2021\wcs\caches\modules-2) [subdir: D:\Develop\Android app\wcs-2021\wcs\caches\modules-2\resources-2.1] cleanup deleted 0 files/directories.
+14:41:13.130 [DEBUG] [org.gradle.cache.internal.AbstractCacheCleanup] artifact cache (D:\Develop\Android app\wcs-2021\wcs\caches\modules-2) [subdir: D:\Develop\Android app\wcs-2021\wcs\caches\modules-2\files-2.1] cleanup deleted 0 files/directories.
+14:41:13.130 [INFO] [org.gradle.cache.internal.LeastRecentlyUsedCacheCleanup] artifact cache (D:\Develop\Android app\wcs-2021\wcs\caches\modules-2) [subdir: D:\Develop\Android app\wcs-2021\wcs\caches\modules-2\files-2.1] removing files not accessed on or after Wed Mar 16 14:40:15 ICT 2022.
+14:41:13.217 [DEBUG] [org.gradle.cache.internal.AbstractCacheCleanup] artifact cache (D:\Develop\Android app\wcs-2021\wcs\caches\modules-2) [subdir: D:\Develop\Android app\wcs-2021\wcs\caches\modules-2\files-2.1] cleanup deleted 0 files/directories.
+14:41:13.218 [DEBUG] [org.gradle.cache.internal.AbstractCacheCleanup] artifact cache (D:\Develop\Android app\wcs-2021\wcs\caches\modules-2) [subdir: D:\Develop\Android app\wcs-2021\wcs\caches\modules-2\metadata-2.71] cleanup deleted 0 files/directories.
+14:41:13.219 [INFO] [org.gradle.cache.internal.DefaultPersistentDirectoryStore] artifact cache (D:\Develop\Android app\wcs-2021\wcs\caches\modules-2) cleaned up in 0.091 secs.
+14:41:13.219 [DEBUG] [org.gradle.cache.internal.DefaultCacheAccess] Cache artifact cache (D:\Develop\Android app\wcs-2021\wcs\caches\modules-2) was closed 108 times.
+14:41:13.219 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for Artifact transforms cache (D:\Develop\Android app\wcs-2021\wcs\caches\transforms-2)
+14:41:13.219 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on Artifact transforms cache (D:\Develop\Android app\wcs-2021\wcs\caches\transforms-2).
+14:41:13.220 [DEBUG] [org.gradle.cache.internal.DefaultPersistentDirectoryStore] Artifact transforms cache (D:\Develop\Android app\wcs-2021\wcs\caches\transforms-2) has last been fully cleaned up 118 hours ago
+14:41:13.220 [INFO] [org.gradle.cache.internal.LeastRecentlyUsedCacheCleanup] Artifact transforms cache (D:\Develop\Android app\wcs-2021\wcs\caches\transforms-2) [subdir: D:\Develop\Android app\wcs-2021\wcs\caches\transforms-2\files-2.1] removing files not accessed on or after Fri Apr 08 14:40:21 ICT 2022.
+14:41:13.913 [INFO] [org.gradle.cache.internal.LoggingEvictionListener] Cache entries evicted. In-memory cache of D:\Develop\Android app\wcs-2021\wcs\caches\journal-1\file-access.bin: Size{1462} MaxSize{1500}, CacheStats{hitCount=0, missCount=1462, loadSuccessCount=1463, loadExceptionCount=0, totalLoadTime=263565200, evictionCount=1} 
+Performance may suffer from in-memory cache misses. Increase max heap size of Gradle build process to reduce cache misses.
+14:41:14.201 [INFO] [org.gradle.cache.internal.LoggingEvictionListener] Cache entries evicted. In-memory cache of D:\Develop\Android app\wcs-2021\wcs\caches\journal-1\file-access.bin: Size{1500} MaxSize{1500}, CacheStats{hitCount=0, missCount=1650, loadSuccessCount=1651, loadExceptionCount=0, totalLoadTime=278828000, evictionCount=151} 
+Performance may suffer from in-memory cache misses. Increase max heap size of Gradle build process to reduce cache misses.
+14:41:14.225 [INFO] [org.gradle.cache.internal.LoggingEvictionListener] Cache entries evicted. In-memory cache of D:\Develop\Android app\wcs-2021\wcs\caches\journal-1\file-access.bin: Size{1500} MaxSize{1500}, CacheStats{hitCount=0, missCount=1800, loadSuccessCount=1801, loadExceptionCount=0, totalLoadTime=287893300, evictionCount=301} 
+Performance may suffer from in-memory cache misses. Increase max heap size of Gradle build process to reduce cache misses.
+14:41:14.314 [INFO] [org.gradle.cache.internal.LoggingEvictionListener] Cache entries evicted. In-memory cache of D:\Develop\Android app\wcs-2021\wcs\caches\journal-1\file-access.bin: Size{1500} MaxSize{1500}, CacheStats{hitCount=0, missCount=1950, loadSuccessCount=1951, loadExceptionCount=0, totalLoadTime=304650600, evictionCount=451} 
+Performance may suffer from in-memory cache misses. Increase max heap size of Gradle build process to reduce cache misses.
+14:41:14.340 [INFO] [org.gradle.cache.internal.LoggingEvictionListener] Cache entries evicted. In-memory cache of D:\Develop\Android app\wcs-2021\wcs\caches\journal-1\file-access.bin: Size{1500} MaxSize{1500}, CacheStats{hitCount=0, missCount=2100, loadSuccessCount=2101, loadExceptionCount=0, totalLoadTime=320110700, evictionCount=601} 
+Performance may suffer from in-memory cache misses. Increase max heap size of Gradle build process to reduce cache misses.
+14:41:14.372 [INFO] [org.gradle.cache.internal.LoggingEvictionListener] Cache entries evicted. In-memory cache of D:\Develop\Android app\wcs-2021\wcs\caches\journal-1\file-access.bin: Size{1500} MaxSize{1500}, CacheStats{hitCount=0, missCount=2250, loadSuccessCount=2251, loadExceptionCount=0, totalLoadTime=335415800, evictionCount=751} 
+Performance may suffer from in-memory cache misses. Increase max heap size of Gradle build process to reduce cache misses.
+14:41:14.423 [INFO] [org.gradle.cache.internal.LoggingEvictionListener] Cache entries evicted. In-memory cache of D:\Develop\Android app\wcs-2021\wcs\caches\journal-1\file-access.bin: Size{1500} MaxSize{1500}, CacheStats{hitCount=0, missCount=2400, loadSuccessCount=2401, loadExceptionCount=0, totalLoadTime=362817700, evictionCount=901} 
+Performance may suffer from in-memory cache misses. Increase max heap size of Gradle build process to reduce cache misses.
+14:41:14.465 [INFO] [org.gradle.cache.internal.LoggingEvictionListener] Cache entries evicted. In-memory cache of D:\Develop\Android app\wcs-2021\wcs\caches\journal-1\file-access.bin: Size{1500} MaxSize{1500}, CacheStats{hitCount=0, missCount=2550, loadSuccessCount=2551, loadExceptionCount=0, totalLoadTime=392664500, evictionCount=1051} 
+Performance may suffer from in-memory cache misses. Increase max heap size of Gradle build process to reduce cache misses.
+14:41:14.478 [INFO] [org.gradle.cache.internal.LoggingEvictionListener] Cache entries evicted. In-memory cache of D:\Develop\Android app\wcs-2021\wcs\caches\journal-1\file-access.bin: Size{1500} MaxSize{1500}, CacheStats{hitCount=0, missCount=2700, loadSuccessCount=2701, loadExceptionCount=0, totalLoadTime=398300800, evictionCount=1201} 
+Performance may suffer from in-memory cache misses. Increase max heap size of Gradle build process to reduce cache misses.
+14:41:14.523 [INFO] [org.gradle.cache.internal.LoggingEvictionListener] Cache entries evicted. In-memory cache of D:\Develop\Android app\wcs-2021\wcs\caches\journal-1\file-access.bin: Size{1500} MaxSize{1500}, CacheStats{hitCount=0, missCount=2850, loadSuccessCount=2851, loadExceptionCount=0, totalLoadTime=409645400, evictionCount=1351} 
+Performance may suffer from in-memory cache misses. Increase max heap size of Gradle build process to reduce cache misses.
+14:41:14.545 [INFO] [org.gradle.cache.internal.LoggingEvictionListener] Cache entries evicted. In-memory cache of D:\Develop\Android app\wcs-2021\wcs\caches\journal-1\file-access.bin: Size{1500} MaxSize{1500}, CacheStats{hitCount=0, missCount=3000, loadSuccessCount=3001, loadExceptionCount=0, totalLoadTime=417541800, evictionCount=1501} 
+Performance may suffer from in-memory cache misses. Increase max heap size of Gradle build process to reduce cache misses.
+14:41:14.552 [DEBUG] [org.gradle.cache.internal.AbstractCacheCleanup] Artifact transforms cache (D:\Develop\Android app\wcs-2021\wcs\caches\transforms-2) [subdir: D:\Develop\Android app\wcs-2021\wcs\caches\transforms-2\files-2.1] cleanup deleted 196 files/directories.
+14:41:14.553 [INFO] [org.gradle.cache.internal.DefaultPersistentDirectoryStore] Artifact transforms cache (D:\Develop\Android app\wcs-2021\wcs\caches\transforms-2) cleaned up in 1.332 secs.
+14:41:14.554 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for journal cache (D:\Develop\Android app\wcs-2021\wcs\caches\journal-1)
+14:41:14.554 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache file-access.bin (D:\Develop\Android app\wcs-2021\wcs\caches\journal-1\file-access.bin)
+14:41:14.554 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on journal cache (D:\Develop\Android app\wcs-2021\wcs\caches\journal-1).
+14:41:14.555 [DEBUG] [org.gradle.cache.internal.DefaultCacheAccess] Cache journal cache (D:\Develop\Android app\wcs-2021\wcs\caches\journal-1) was closed 11 times.
+14:41:14.556 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for execution history cache (D:\Develop\Android app\wcs-2021\wcs\caches\5.4.1\executionHistory)
+14:41:14.556 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache executionHistory.bin (D:\Develop\Android app\wcs-2021\wcs\caches\5.4.1\executionHistory\executionHistory.bin)
+14:41:14.556 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on execution history cache (D:\Develop\Android app\wcs-2021\wcs\caches\5.4.1\executionHistory).
+14:41:14.558 [DEBUG] [org.gradle.cache.internal.DefaultCacheAccess] Cache execution history cache (D:\Develop\Android app\wcs-2021\wcs\caches\5.4.1\executionHistory) was closed 2 times.
+14:41:14.559 [DEBUG] [org.gradle.cache.internal.VersionSpecificCacheCleanupAction] Processed version-specific caches at D:\Develop\Android app\wcs-2021\wcs\caches for cleanup in 0.0 secs
+Daemon vm is shutting down... The daemon has exited normally or was terminated in response to a user interrupt.
+14:41:14.567 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Removing daemon address: [cc65806b-c83c-4226-958d-3407d76f8b23 port:32359, addresses:[/127.0.0.1, /0:0:0:0:0:0:0:1]]
+14:41:14.568 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+14:41:14.568 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+14:41:14.569 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
